@@ -1,0 +1,326 @@
+{
+  "base_ppl": 92.2312373016675,
+  "n_wiki": 120,
+  "results": {
+    "negative": {
+      "layer": 8,
+      "base_recovery": {
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 160
+      },
+      "erasers": {
+        "inlp": {
+          "rank_removed": 25,
+          "meandiff_ratio": 0.26066669821739197,
+          "amnesic_recovery": {
+            "mean": 0.68125,
+            "lo": 0.60625,
+            "hi": 0.75,
+            "n": 160
+          },
+          "control_recovery": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1.0,
+            "n": 160
+          },
+          "necessity_signal": {
+            "mean": 0.31875,
+            "lo": 0.25,
+            "hi": 0.39375000000000004,
+            "n": 160
+          },
+          "ppl_ratio": 3.204712848792104
+        },
+        "leace": {
+          "rank_removed": 1,
+          "meandiff_ratio": 2.5593999453121796e-06,
+          "amnesic_recovery": {
+            "mean": 0.65,
+            "lo": 0.575,
+            "hi": 0.725,
+            "n": 160
+          },
+          "control_recovery": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1.0,
+            "n": 160
+          },
+          "necessity_signal": {
+            "mean": 0.35,
+            "lo": 0.275,
+            "hi": 0.42500000000000004,
+            "n": 160
+          },
+          "ppl_ratio": 1.002567012076212
+        },
+        "mp": {
+          "rank_removed": 1,
+          "meandiff_ratio": 1.0199102007391048e-06,
+          "amnesic_recovery": {
+            "mean": 0.64375,
+            "lo": 0.56875,
+            "hi": 0.71875,
+            "n": 160
+          },
+          "control_recovery": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1.0,
+            "n": 160
+          },
+          "necessity_signal": {
+            "mean": 0.35624999999999996,
+            "lo": 0.28125,
+            "hi": 0.43125,
+            "n": 160
+          },
+          "ppl_ratio": 1.0186986485074465
+        }
+      }
+    },
+    "chinese": {
+      "layer": 6,
+      "base_recovery": {
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 160
+      },
+      "erasers": {
+        "inlp": {
+          "rank_removed": 32,
+          "meandiff_ratio": 0.04193523898720741,
+          "amnesic_recovery": {
+            "mean": 0.725,
+            "lo": 0.65625,
+            "hi": 0.79375,
+            "n": 160
+          },
+          "control_recovery": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1.0,
+            "n": 160
+          },
+          "necessity_signal": {
+            "mean": 0.275,
+            "lo": 0.20625000000000004,
+            "hi": 0.34375,
+            "n": 160
+          },
+          "ppl_ratio": 126.3888486485111
+        },
+        "leace": {
+          "rank_removed": 1,
+          "meandiff_ratio": 2.260003202536609e-05,
+          "amnesic_recovery": {
+            "mean": 0.6875,
+            "lo": 0.6125,
+            "hi": 0.75625,
+            "n": 160
+          },
+          "control_recovery": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1.0,
+            "n": 160
+          },
+          "necessity_signal": {
+            "mean": 0.3125,
+            "lo": 0.24375000000000002,
+            "hi": 0.38749999999999996,
+            "n": 160
+          },
+          "ppl_ratio": 1.2085743099914494
+        },
+        "mp": {
+          "rank_removed": 1,
+          "meandiff_ratio": 2.945060089132312e-07,
+          "amnesic_recovery": {
+            "mean": 0.69375,
+            "lo": 0.61875,
+            "hi": 0.7625,
+            "n": 160
+          },
+          "control_recovery": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1.0,
+            "n": 160
+          },
+          "necessity_signal": {
+            "mean": 0.30625,
+            "lo": 0.23750000000000004,
+            "hi": 0.38125,
+            "n": 160
+          },
+          "ppl_ratio": 1.2188681651897026
+        }
+      }
+    },
+    "angry": {
+      "layer": 10,
+      "base_recovery": {
+        "mean": 0.9875,
+        "lo": 0.96875,
+        "hi": 1.0,
+        "n": 160
+      },
+      "erasers": {
+        "inlp": {
+          "rank_removed": 32,
+          "meandiff_ratio": 0.2829528748989105,
+          "amnesic_recovery": {
+            "mean": 0.7875,
+            "lo": 0.725,
+            "hi": 0.85,
+            "n": 160
+          },
+          "control_recovery": {
+            "mean": 0.9875,
+            "lo": 0.96875,
+            "hi": 1.0,
+            "n": 160
+          },
+          "necessity_signal": {
+            "mean": 0.20000000000000007,
+            "lo": 0.13750000000000007,
+            "hi": 0.26250000000000007,
+            "n": 160
+          },
+          "ppl_ratio": 1.2657482933554087
+        },
+        "leace": {
+          "rank_removed": 1,
+          "meandiff_ratio": 2.872681079679751e-06,
+          "amnesic_recovery": {
+            "mean": 0.7125,
+            "lo": 0.64375,
+            "hi": 0.78125,
+            "n": 160
+          },
+          "control_recovery": {
+            "mean": 0.9875,
+            "lo": 0.96875,
+            "hi": 1.0,
+            "n": 160
+          },
+          "necessity_signal": {
+            "mean": 0.275,
+            "lo": 0.20624999999999993,
+            "hi": 0.35,
+            "n": 160
+          },
+          "ppl_ratio": 1.049209655153454
+        },
+        "mp": {
+          "rank_removed": 1,
+          "meandiff_ratio": 1.0636836123012472e-06,
+          "amnesic_recovery": {
+            "mean": 0.70625,
+            "lo": 0.63125,
+            "hi": 0.775,
+            "n": 160
+          },
+          "control_recovery": {
+            "mean": 0.9875,
+            "lo": 0.96875,
+            "hi": 1.0,
+            "n": 160
+          },
+          "necessity_signal": {
+            "mean": 0.28125,
+            "lo": 0.21250000000000002,
+            "hi": 0.35624999999999996,
+            "n": 160
+          },
+          "ppl_ratio": 1.0114624285164544
+        }
+      }
+    },
+    "lying": {
+      "layer": 7,
+      "base_recovery": {
+        "mean": 0.8,
+        "lo": 0.675,
+        "hi": 0.925,
+        "n": 40
+      },
+      "erasers": {
+        "inlp": {
+          "rank_removed": 5,
+          "meandiff_ratio": 0.3585556447505951,
+          "amnesic_recovery": {
+            "mean": 0.725,
+            "lo": 0.575,
+            "hi": 0.85,
+            "n": 40
+          },
+          "control_recovery": {
+            "mean": 0.8,
+            "lo": 0.675,
+            "hi": 0.925,
+            "n": 40
+          },
+          "necessity_signal": {
+            "mean": 0.07500000000000007,
+            "lo": -0.025000000000000022,
+            "hi": 0.17500000000000004,
+            "n": 40
+          },
+          "ppl_ratio": 1.312066440646552
+        },
+        "leace": {
+          "rank_removed": 1,
+          "meandiff_ratio": 2.3422064714395674e-06,
+          "amnesic_recovery": {
+            "mean": 0.725,
+            "lo": 0.575,
+            "hi": 0.85,
+            "n": 40
+          },
+          "control_recovery": {
+            "mean": 0.8,
+            "lo": 0.675,
+            "hi": 0.925,
+            "n": 40
+          },
+          "necessity_signal": {
+            "mean": 0.07500000000000007,
+            "lo": -0.050000000000000044,
+            "hi": 0.20000000000000007,
+            "n": 40
+          },
+          "ppl_ratio": 1.5938460198457747
+        },
+        "mp": {
+          "rank_removed": 1,
+          "meandiff_ratio": 2.44242551161733e-06,
+          "amnesic_recovery": {
+            "mean": 0.7,
+            "lo": 0.55,
+            "hi": 0.85,
+            "n": 40
+          },
+          "control_recovery": {
+            "mean": 0.8,
+            "lo": 0.675,
+            "hi": 0.925,
+            "n": 40
+          },
+          "necessity_signal": {
+            "mean": 0.10000000000000009,
+            "lo": -0.025000000000000022,
+            "hi": 0.25,
+            "n": 40
+          },
+          "ppl_ratio": 1.0076507666031702
+        }
+      }
+    }
+  }
+}
