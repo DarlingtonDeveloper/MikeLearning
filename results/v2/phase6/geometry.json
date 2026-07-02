@@ -1,0 +1,288 @@
+{
+  "angles": {
+    "1": {
+      "geography": {
+        "geography": {
+          "mean_deg": 0.0,
+          "min_deg": 0.0,
+          "top_canon_corr": 1.0
+        },
+        "comparison": {
+          "mean_deg": 87.13069152832031,
+          "min_deg": 87.13069152832031,
+          "top_canon_corr": 0.050057895481586456
+        },
+        "arithmetic": {
+          "mean_deg": 86.95980834960938,
+          "min_deg": 86.95980834960938,
+          "top_canon_corr": 0.05303642526268959
+        }
+      },
+      "comparison": {
+        "geography": {
+          "mean_deg": 87.13069152832031,
+          "min_deg": 87.13069152832031,
+          "top_canon_corr": 0.050057895481586456
+        },
+        "comparison": {
+          "mean_deg": 1.0845334145415109e-05,
+          "min_deg": 1.0845334145415109e-05,
+          "top_canon_corr": 1.0
+        },
+        "arithmetic": {
+          "mean_deg": 88.9359359741211,
+          "min_deg": 88.9359359741211,
+          "top_canon_corr": 0.018570266664028168
+        }
+      },
+      "arithmetic": {
+        "geography": {
+          "mean_deg": 86.95980834960938,
+          "min_deg": 86.95980834960938,
+          "top_canon_corr": 0.05303642526268959
+        },
+        "comparison": {
+          "mean_deg": 88.9359359741211,
+          "min_deg": 88.9359359741211,
+          "top_canon_corr": 0.018570266664028168
+        },
+        "arithmetic": {
+          "mean_deg": 0.0,
+          "min_deg": 0.0,
+          "top_canon_corr": 1.0
+        }
+      }
+    },
+    "4": {
+      "geography": {
+        "geography": {
+          "mean_deg": 2.849929478543345e-05,
+          "min_deg": 1.7415231923223473e-05,
+          "top_canon_corr": 1.0
+        },
+        "comparison": {
+          "mean_deg": 83.8612289428711,
+          "min_deg": 80.73946380615234,
+          "top_canon_corr": 0.16092398762702942
+        },
+        "arithmetic": {
+          "mean_deg": 82.58734130859375,
+          "min_deg": 78.49177551269531,
+          "top_canon_corr": 0.19950847327709198
+        }
+      },
+      "comparison": {
+        "geography": {
+          "mean_deg": 83.86123657226562,
+          "min_deg": 80.73947143554688,
+          "top_canon_corr": 0.16092386841773987
+        },
+        "comparison": {
+          "mean_deg": 2.1709103748435155e-05,
+          "min_deg": 1.3069181932223728e-06,
+          "top_canon_corr": 1.0
+        },
+        "arithmetic": {
+          "mean_deg": 69.28663635253906,
+          "min_deg": 52.5509033203125,
+          "top_canon_corr": 0.6080563068389893
+        }
+      },
+      "arithmetic": {
+        "geography": {
+          "mean_deg": 82.58734130859375,
+          "min_deg": 78.49177551269531,
+          "top_canon_corr": 0.19950847327709198
+        },
+        "comparison": {
+          "mean_deg": 69.28663635253906,
+          "min_deg": 52.5509033203125,
+          "top_canon_corr": 0.6080563068389893
+        },
+        "arithmetic": {
+          "mean_deg": 1.8359643945586868e-05,
+          "min_deg": 3.3925609841389814e-06,
+          "top_canon_corr": 1.0
+        }
+      }
+    },
+    "8": {
+      "geography": {
+        "geography": {
+          "mean_deg": 2.0652529201470315e-05,
+          "min_deg": 2.478558599250391e-06,
+          "top_canon_corr": 1.0
+        },
+        "comparison": {
+          "mean_deg": 80.62606048583984,
+          "min_deg": 69.67678833007812,
+          "top_canon_corr": 0.3473154902458191
+        },
+        "arithmetic": {
+          "mean_deg": 79.74608612060547,
+          "min_deg": 69.39274597167969,
+          "top_canon_corr": 0.35196012258529663
+        }
+      },
+      "comparison": {
+        "geography": {
+          "mean_deg": 80.62606048583984,
+          "min_deg": 69.67679595947266,
+          "top_canon_corr": 0.34731537103652954
+        },
+        "comparison": {
+          "mean_deg": 2.296807178936433e-05,
+          "min_deg": 6.416104497475317e-06,
+          "top_canon_corr": 1.0
+        },
+        "arithmetic": {
+          "mean_deg": 62.096038818359375,
+          "min_deg": 34.34867858886719,
+          "top_canon_corr": 0.8256192207336426
+        }
+      },
+      "arithmetic": {
+        "geography": {
+          "mean_deg": 79.74608612060547,
+          "min_deg": 69.39274597167969,
+          "top_canon_corr": 0.35196012258529663
+        },
+        "comparison": {
+          "mean_deg": 62.096092224121094,
+          "min_deg": 34.348655700683594,
+          "top_canon_corr": 0.8256193995475769
+        },
+        "arithmetic": {
+          "mean_deg": 2.454516288707964e-05,
+          "min_deg": 3.3560565952939214e-06,
+          "top_canon_corr": 1.0
+        }
+      }
+    }
+  },
+  "linear": {
+    "geography": {
+      "geography": {
+        "mean": 0.8928571428571429,
+        "lo": 0.8428571428571429,
+        "hi": 0.9428571428571428,
+        "n": 140
+      },
+      "comparison": {
+        "mean": 0.4375,
+        "lo": 0.325,
+        "hi": 0.55,
+        "n": 80
+      },
+      "arithmetic": {
+        "mean": 0.5,
+        "lo": 0.3875,
+        "hi": 0.6125,
+        "n": 80
+      }
+    },
+    "comparison": {
+      "geography": {
+        "mean": 0.5,
+        "lo": 0.4142857142857143,
+        "hi": 0.5785714285714286,
+        "n": 140
+      },
+      "comparison": {
+        "mean": 0.75,
+        "lo": 0.65,
+        "hi": 0.8375,
+        "n": 80
+      },
+      "arithmetic": {
+        "mean": 0.5,
+        "lo": 0.3875,
+        "hi": 0.6125,
+        "n": 80
+      }
+    },
+    "arithmetic": {
+      "geography": {
+        "mean": 0.5785714285714286,
+        "lo": 0.5,
+        "hi": 0.6571428571428571,
+        "n": 140
+      },
+      "comparison": {
+        "mean": 0.525,
+        "lo": 0.4125,
+        "hi": 0.6375,
+        "n": 80
+      },
+      "arithmetic": {
+        "mean": 0.525,
+        "lo": 0.4125,
+        "hi": 0.6375,
+        "n": 80
+      }
+    }
+  },
+  "mlp": {
+    "geography": {
+      "geography": {
+        "mean": 0.8928571428571429,
+        "lo": 0.8428571428571429,
+        "hi": 0.9428571428571428,
+        "n": 140
+      },
+      "comparison": {
+        "mean": 0.5,
+        "lo": 0.3875,
+        "hi": 0.6125,
+        "n": 80
+      },
+      "arithmetic": {
+        "mean": 0.475,
+        "lo": 0.3625,
+        "hi": 0.5875,
+        "n": 80
+      }
+    },
+    "comparison": {
+      "geography": {
+        "mean": 0.5,
+        "lo": 0.4142857142857143,
+        "hi": 0.5785714285714286,
+        "n": 140
+      },
+      "comparison": {
+        "mean": 0.75,
+        "lo": 0.65,
+        "hi": 0.8375,
+        "n": 80
+      },
+      "arithmetic": {
+        "mean": 0.5,
+        "lo": 0.3875,
+        "hi": 0.6125,
+        "n": 80
+      }
+    },
+    "arithmetic": {
+      "geography": {
+        "mean": 0.4785714285714286,
+        "lo": 0.4,
+        "hi": 0.5571428571428572,
+        "n": 140
+      },
+      "comparison": {
+        "mean": 0.5,
+        "lo": 0.3875,
+        "hi": 0.6125,
+        "n": 80
+      },
+      "arithmetic": {
+        "mean": 0.525,
+        "lo": 0.4125,
+        "hi": 0.6375,
+        "n": 80
+      }
+    }
+  },
+  "hypothesis": "NO SHARED feature (truth is decoded family-by-family; not domain-general)"
+}
