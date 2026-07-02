@@ -1,0 +1,815 @@
+:root {
+  /* Base surfaces — deep, layered, with hairline separation for depth. */
+  --bg: #090b10;
+  --surface: #0f131b;      /* panels */
+  --surface-2: #1a2029;    /* inputs / insets (kept near recharts tooltip bg) */
+  --surface-3: #212a36;    /* hover */
+  --border: #242c3a;
+  --border-strong: #313b4c;
+  --hairline: rgba(255, 255, 255, 0.05);
+
+  --text: #eef1f6;
+  --text-dim: #aab3c3;     /* lighter than before -> secondary copy stays readable */
+  --muted: #8b95a5;        /* matches chart neutrals hardcoded in components */
+
+  /* Identity accent — used ONLY for interactive chrome, never for data. */
+  --accent: #7c83ff;
+  --accent-2: #a074ff;
+  --accent-weak: rgba(124, 131, 255, 0.14);
+  --accent-glow: rgba(124, 131, 255, 0.42);
+
+  /* Data colors — mirror the hardcoded hexes in the chart components. */
+  --pos: #f5a623;
+  --neg: #4c8bf5;
+  --steer: #3fb950;
+
+  /* Semantic status. */
+  --green: #3fb950;
+  --amber: #d29922;
+  --red: #f85149;
+
+  /* CJK fonts appended so Chinese glyphs render (Menlo/SF Mono lack them);
+     Latin still uses the mono faces first, CJK falls through to these. */
+  --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas,
+    "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", monospace;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica,
+    Arial, sans-serif;
+
+  --r-sm: 7px;
+  --r: 11px;
+  --r-lg: 15px;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 12px 30px -16px rgba(0, 0, 0, 0.75);
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Subtle ambient glow so the flat dark plane has some life. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(900px 500px at 12% -8%, rgba(124, 131, 255, 0.10), transparent 60%),
+    radial-gradient(800px 500px at 100% 0%, rgba(63, 185, 80, 0.05), transparent 55%);
+  z-index: 0;
+}
+
+.app {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 288px 1fr;
+  min-height: 100vh;
+}
+
+/* ============================ Control rail ============================ */
+.rail {
+  background: linear-gradient(180deg, #10141d 0%, #0d1019 100%);
+  border-right: 1px solid var(--border);
+  padding: 20px 18px;
+  position: sticky;
+  top: 0;
+  align-self: start;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 22px;
+}
+
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: linear-gradient(140deg, var(--accent) 0%, var(--accent-2) 100%);
+  position: relative;
+  flex: none;
+  box-shadow: 0 4px 14px -4px var(--accent-glow), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+/* A little "direction vector" glyph — nods at the steering concept. */
+.brand-mark::after {
+  content: "";
+  position: absolute;
+  left: 9px;
+  bottom: 9px;
+  width: 16px;
+  height: 16px;
+  border-left: 2px solid rgba(255, 255, 255, 0.92);
+  border-bottom: 2px solid rgba(255, 255, 255, 0.92);
+  border-bottom-left-radius: 2px;
+  transform: rotate(-45deg);
+  transform-origin: bottom left;
+}
+
+.brand h1 {
+  font-size: 15px;
+  font-weight: 650;
+  margin: 0;
+  letter-spacing: -0.2px;
+}
+
+.subtitle {
+  color: var(--muted);
+  font-size: 11.5px;
+  letter-spacing: 0.2px;
+}
+
+.rail-section {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1px;
+  color: var(--text-dim);
+  margin: 22px 0 11px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid var(--hairline);
+}
+.rail-section:first-of-type {
+  margin-top: 4px;
+}
+
+/* ============================ Main area ============================ */
+.main {
+  padding: 20px 22px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
+}
+
+.main-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 2px 2px 0;
+}
+
+.crumbs {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13px;
+  color: var(--text-dim);
+}
+.crumb.strong {
+  color: var(--text);
+  font-family: var(--mono);
+  font-weight: 600;
+}
+.crumb {
+  text-transform: none;
+}
+.crumb-sep {
+  color: var(--border-strong);
+}
+
+.gap-chip {
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+.gap-chip.gap-green {
+  color: var(--green);
+  border-color: rgba(63, 185, 80, 0.4);
+  background: rgba(63, 185, 80, 0.08);
+}
+.gap-chip.gap-amber {
+  color: var(--amber);
+  border-color: rgba(210, 153, 34, 0.4);
+  background: rgba(210, 153, 34, 0.08);
+}
+.gap-chip.gap-red {
+  color: var(--red);
+  border-color: rgba(248, 81, 73, 0.4);
+  background: rgba(248, 81, 73, 0.08);
+}
+
+/* ============================ Tabs ============================ */
+.tabbar {
+  display: flex;
+  gap: 2px;
+  border-bottom: 1px solid var(--border);
+}
+.tab {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  color: var(--text-dim);
+  font-size: 13px;
+  font-weight: 550;
+  padding: 10px 16px;
+  box-shadow: none;
+  transition: color 0.15s var(--ease), border-color 0.15s var(--ease);
+}
+.tab:hover:not(:disabled) {
+  color: var(--text);
+  background: transparent;
+  filter: none;
+}
+.tab:active:not(:disabled) {
+  transform: none;
+}
+.tab-active {
+  color: var(--text);
+  border-bottom-color: var(--accent);
+}
+.tab:disabled {
+  opacity: 0.4;
+}
+.tab-body {
+  margin-top: 18px;
+}
+/* The `hidden` attribute must win so inactive tabs stay mounted but unrendered. */
+.tab-body[hidden] {
+  display: none;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.95fr) minmax(320px, 1.35fr) minmax(300px, 1.15fr);
+  gap: 18px;
+  align-items: stretch;
+}
+
+@media (max-width: 1240px) {
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================ Panels ============================ */
+.panel {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.015), transparent 42%),
+    var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  padding: 20px;
+  box-shadow: var(--shadow);
+  min-width: 0;
+}
+
+.panel h2 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 15.5px;
+  letter-spacing: -0.1px;
+  color: var(--text);
+  margin: 0 0 8px;
+  font-weight: 600;
+}
+.panel h2::before {
+  content: "";
+  width: 3px;
+  height: 15px;
+  border-radius: 2px;
+  background: linear-gradient(var(--accent), var(--accent-2));
+}
+
+.panel h3 {
+  font-size: 13px;
+  letter-spacing: 0;
+  color: var(--text-dim);
+  margin: 18px 0 8px;
+  font-weight: 600;
+}
+
+/* Plain-language one-liner under a panel title: "what am I looking at?" */
+.panel-lead {
+  color: var(--text-dim);
+  font-size: 12.5px;
+  line-height: 1.6;
+  margin: 0 0 16px;
+  max-width: 64ch;
+}
+
+/* Human verdict (e.g. "Yes — clearly represented") + its explanation. */
+.verdict {
+  font-size: 16px;
+  font-weight: 650;
+  letter-spacing: -0.1px;
+  margin: 2px 0 4px;
+}
+.verdict-sub {
+  color: var(--text-dim);
+  font-size: 12.5px;
+  line-height: 1.6;
+  margin-bottom: 8px;
+  max-width: 60ch;
+}
+
+.divider {
+  border: 0;
+  border-top: 1px solid var(--hairline);
+  margin: 16px 0;
+}
+
+/* ============================ Form controls ============================ */
+.field {
+  margin-bottom: 15px;
+}
+
+.field label {
+  display: block;
+  font-size: 12px;
+  color: var(--text-dim);
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.field .btn-row {
+  margin-top: 9px;
+}
+
+input[type="text"],
+select,
+textarea {
+  width: 100%;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: var(--r-sm);
+  padding: 8px 10px;
+  font-size: 13px;
+  font-family: inherit;
+  transition: border-color 0.15s var(--ease), box-shadow 0.15s var(--ease),
+    background 0.15s var(--ease);
+}
+
+input[type="text"]:hover,
+select:hover,
+textarea:hover {
+  border-color: var(--border-strong);
+}
+
+input[type="text"]:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-weak);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 58px;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+/* Custom select caret. */
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'><path d='M2.5 4.5L6 8l3.5-3.5' fill='none' stroke='%238b95a5' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  padding-right: 30px;
+  cursor: pointer;
+}
+
+/* Custom range slider (webkit + moz). */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 20px;
+  background: transparent;
+  cursor: pointer;
+  margin: 2px 0;
+}
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 5px;
+  border-radius: 999px;
+  /* --fill (0-100%) is set inline from the input value; track fills to the thumb. */
+  background: linear-gradient(
+    to right,
+    var(--accent) var(--fill, 0%),
+    var(--surface-3) var(--fill, 0%)
+  );
+  border: 1px solid var(--border);
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 16px;
+  height: 16px;
+  margin-top: -7px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 2px solid var(--bg);
+  box-shadow: 0 0 0 3px var(--accent-weak);
+  transition: box-shadow 0.15s var(--ease);
+}
+input[type="range"]:hover::-webkit-slider-thumb {
+  box-shadow: 0 0 0 4px var(--accent-weak);
+}
+input[type="range"]:focus-visible::-webkit-slider-thumb {
+  box-shadow: 0 0 0 4px var(--accent-glow);
+}
+input[type="range"]::-moz-range-track {
+  height: 5px;
+  border-radius: 999px;
+  background: var(--surface-3);
+  border: 1px solid var(--border);
+}
+/* Firefox fills natively via range-progress. */
+input[type="range"]::-moz-range-progress {
+  height: 5px;
+  border-radius: 999px;
+  background: var(--accent);
+}
+input[type="range"]::-moz-range-thumb {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 2px solid var(--bg);
+  box-shadow: 0 0 0 3px var(--accent-weak);
+}
+input[type="range"]:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button {
+  background: linear-gradient(180deg, var(--accent), #6a72f2);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--r-sm);
+  padding: 8px 15px;
+  font-size: 13px;
+  font-weight: 550;
+  cursor: pointer;
+  font-family: inherit;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.15);
+  transition: filter 0.15s var(--ease), transform 0.05s var(--ease),
+    background 0.15s var(--ease);
+}
+button:hover:not(:disabled) {
+  filter: brightness(1.08);
+}
+button:active:not(:disabled) {
+  transform: translateY(1px);
+}
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+button.secondary {
+  background: var(--surface-2);
+  border: 1px solid var(--border-strong);
+  color: var(--text);
+  box-shadow: none;
+}
+button.secondary:hover:not(:disabled) {
+  background: var(--surface-3);
+  filter: none;
+}
+
+button.ghost {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-dim);
+  box-shadow: none;
+}
+button.ghost:hover:not(:disabled) {
+  background: var(--surface-2);
+  color: var(--text);
+  filter: none;
+}
+
+.btn-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+/* ============================ Text utilities ============================ */
+.mono {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+.muted {
+  color: var(--muted);
+}
+.warn {
+  color: var(--amber);
+}
+.caption {
+  font-size: 12px;
+  color: var(--text-dim);
+  margin-top: 8px;
+  line-height: 1.6;
+}
+
+/* ============================ Status pill ============================ */
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+}
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--muted);
+  box-shadow: 0 0 0 3px rgba(139, 149, 165, 0.12);
+}
+.dot.ok {
+  background: var(--green);
+  box-shadow: 0 0 0 3px rgba(63, 185, 80, 0.18);
+}
+.dot.bad {
+  background: var(--red);
+  box-shadow: 0 0 0 3px rgba(248, 81, 73, 0.18);
+}
+
+.kv {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  padding: 4px 0;
+  border-bottom: 1px solid var(--hairline);
+}
+.kv:last-child {
+  border-bottom: 0;
+}
+.kv .k {
+  color: var(--muted);
+}
+.kv .v {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ============================ Probe readout ============================ */
+.readout {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+  align-items: flex-end;
+}
+.metric {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.metric .label {
+  font-size: 11.5px;
+  color: var(--text-dim);
+  letter-spacing: 0;
+  font-weight: 500;
+}
+.metric .value {
+  font-size: 26px;
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--text-dim);
+}
+.metric.big .value {
+  font-size: 46px;
+  letter-spacing: -1px;
+}
+.gap-green {
+  color: var(--green);
+}
+.gap-amber {
+  color: var(--amber);
+}
+.gap-red {
+  color: var(--red);
+}
+
+.small-metrics {
+  display: flex;
+  gap: 26px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+/* ============================ Callout ============================ */
+.callout {
+  background: linear-gradient(180deg, rgba(210, 153, 34, 0.1), rgba(210, 153, 34, 0.05));
+  border: 1px solid rgba(210, 153, 34, 0.35);
+  border-left: 3px solid var(--amber);
+  border-radius: var(--r-sm);
+  padding: 11px 13px;
+  font-size: 12.5px;
+  line-height: 1.55;
+  margin-bottom: 15px;
+  color: #f0d9a8;
+}
+.callout strong {
+  color: #ffe9b8;
+}
+
+/* ============================ Streaming output ============================ */
+.stream-box {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  padding: 13px 14px;
+  min-height: 104px;
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  word-break: break-word;
+  position: relative;
+}
+.stream-box .cursor {
+  color: var(--accent);
+  animation: blink 1s steps(1) infinite;
+}
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* ============================ Sweep list ============================ */
+.sweep-controls {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+}
+.sweep-controls .grow {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+.sweep-row {
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  padding: 11px 13px;
+  margin-bottom: 9px;
+  background: var(--surface-2);
+  transition: border-color 0.15s var(--ease);
+}
+.sweep-row:hover {
+  border-color: var(--border-strong);
+}
+.sweep-head {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 8px;
+}
+.dose-index {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 6px;
+  background: var(--surface-3);
+  border: 1px solid var(--border-strong);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text-dim);
+}
+.sweep-bar {
+  flex: 1;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--surface-3);
+  overflow: hidden;
+}
+.sweep-bar-fill {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  /* low dose (cool) → high dose (hot): visual dose-response ramp. */
+  background: linear-gradient(90deg, var(--steer), var(--pos) 65%, var(--red));
+}
+.sweep-meta {
+  flex: none;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+.sweep-text {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: var(--text);
+}
+
+/* ============================ Spinner / states ============================ */
+.spinner {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--border-strong);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+  vertical-align: -2px;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.state-line {
+  color: var(--muted);
+  font-size: 12.5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.error-line {
+  color: var(--red);
+  font-size: 12.5px;
+  margin-top: 7px;
+}
+
+/* ============================ Legend ============================ */
+.legend {
+  display: flex;
+  gap: 16px;
+  font-size: 12px;
+  margin-top: 10px;
+  color: var(--text-dim);
+}
+.legend .swatch {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  margin-right: 6px;
+  vertical-align: 0px;
+}
+
+.readout-value {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.slider-readout {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 12px;
+  margin-top: 6px;
+  color: var(--muted);
+}
+
+/* Placeholder / empty states inside charts and boxes. */
+.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 140px;
+  color: var(--muted);
+  font-size: 12.5px;
+  text-align: center;
+}
