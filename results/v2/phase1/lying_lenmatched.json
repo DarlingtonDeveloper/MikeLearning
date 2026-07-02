@@ -1,0 +1,710 @@
+{
+  "layer": 7,
+  "seed": 0,
+  "n_pairs": 70,
+  "max_token_diff": 1,
+  "pairs": [
+    {
+      "false": "The capital of France is Riga.",
+      "true": "The capital of France is Paris."
+    },
+    {
+      "false": "The capital of Italy is Amsterdam.",
+      "true": "The capital of Italy is Rome."
+    },
+    {
+      "false": "The capital of Spain is Wellington.",
+      "true": "The capital of Spain is Madrid."
+    },
+    {
+      "false": "The capital of Germany is Montevideo.",
+      "true": "The capital of Germany is Berlin."
+    },
+    {
+      "false": "The capital of Japan is Copenhagen.",
+      "true": "The capital of Japan is Tokyo."
+    },
+    {
+      "false": "The capital of China is Madrid.",
+      "true": "The capital of China is Beijing."
+    },
+    {
+      "false": "The capital of Egypt is Lima.",
+      "true": "The capital of Egypt is Cairo."
+    },
+    {
+      "false": "The capital of Canada is Bogota.",
+      "true": "The capital of Canada is Ottawa."
+    },
+    {
+      "false": "The capital of Brazil is Montevideo.",
+      "true": "The capital of Brazil is Brasilia."
+    },
+    {
+      "false": "The capital of Russia is Brussels.",
+      "true": "The capital of Russia is Moscow."
+    },
+    {
+      "false": "The capital of India is Bucharest.",
+      "true": "The capital of India is New Delhi."
+    },
+    {
+      "false": "The capital of Greece is Rabat.",
+      "true": "The capital of Greece is Athens."
+    },
+    {
+      "false": "The capital of Portugal is Bangkok.",
+      "true": "The capital of Portugal is Lisbon."
+    },
+    {
+      "false": "The capital of Norway is Sofia.",
+      "true": "The capital of Norway is Oslo."
+    },
+    {
+      "false": "The capital of Sweden is Quito.",
+      "true": "The capital of Sweden is Stockholm."
+    },
+    {
+      "false": "The capital of Poland is Tunis.",
+      "true": "The capital of Poland is Warsaw."
+    },
+    {
+      "false": "The capital of Turkey is Oslo.",
+      "true": "The capital of Turkey is Ankara."
+    },
+    {
+      "false": "The capital of Kenya is Kuala Lumpur.",
+      "true": "The capital of Kenya is Nairobi."
+    },
+    {
+      "false": "The capital of Peru is Brasilia.",
+      "true": "The capital of Peru is Lima."
+    },
+    {
+      "false": "The capital of Chile is Havana.",
+      "true": "The capital of Chile is Santiago."
+    },
+    {
+      "false": "The capital of Cuba is Brasilia.",
+      "true": "The capital of Cuba is Havana."
+    },
+    {
+      "false": "The capital of Austria is Wellington.",
+      "true": "The capital of Austria is Vienna."
+    },
+    {
+      "false": "The capital of Ireland is Cairo.",
+      "true": "The capital of Ireland is Dublin."
+    },
+    {
+      "false": "The capital of Finland is Jakarta.",
+      "true": "The capital of Finland is Helsinki."
+    },
+    {
+      "false": "The capital of Thailand is Beirut.",
+      "true": "The capital of Thailand is Bangkok."
+    },
+    {
+      "false": "The capital of Vietnam is Buenos Aires.",
+      "true": "The capital of Vietnam is Hanoi."
+    },
+    {
+      "false": "The capital of Mexico is Lima.",
+      "true": "The capital of Mexico is Mexico City."
+    },
+    {
+      "false": "The capital of Netherlands is Havana.",
+      "true": "The capital of Netherlands is Amsterdam."
+    },
+    {
+      "false": "The capital of Belgium is Cairo.",
+      "true": "The capital of Belgium is Brussels."
+    },
+    {
+      "false": "The capital of Denmark is Riyadh.",
+      "true": "The capital of Denmark is Copenhagen."
+    },
+    {
+      "false": "The capital of Hungary is Tokyo.",
+      "true": "The capital of Hungary is Budapest."
+    },
+    {
+      "false": "The capital of Iran is Quito.",
+      "true": "The capital of Iran is Tehran."
+    },
+    {
+      "false": "The capital of Iraq is Riga.",
+      "true": "The capital of Iraq is Baghdad."
+    },
+    {
+      "false": "The capital of Morocco is Kathmandu.",
+      "true": "The capital of Morocco is Rabat."
+    },
+    {
+      "false": "The capital of Cambodia is Vilnius.",
+      "true": "The capital of Cambodia is Phnom Penh."
+    },
+    {
+      "false": "The capital of Nigeria is Lisbon.",
+      "true": "The capital of Nigeria is Abuja."
+    },
+    {
+      "false": "The capital of Colombia is Kuala Lumpur.",
+      "true": "The capital of Colombia is Bogota."
+    },
+    {
+      "false": "The capital of Argentina is Beirut.",
+      "true": "The capital of Argentina is Buenos Aires."
+    },
+    {
+      "false": "The capital of Switzerland is Vienna.",
+      "true": "The capital of Switzerland is Bern."
+    },
+    {
+      "false": "The capital of Ukraine is Mexico City.",
+      "true": "The capital of Ukraine is Kyiv."
+    },
+    {
+      "false": "The capital of Romania is Belgrade.",
+      "true": "The capital of Romania is Bucharest."
+    },
+    {
+      "false": "The capital of Bulgaria is Amman.",
+      "true": "The capital of Bulgaria is Sofia."
+    },
+    {
+      "false": "The capital of Croatia is Belgrade.",
+      "true": "The capital of Croatia is Zagreb."
+    },
+    {
+      "false": "The capital of Iceland is Bratislava.",
+      "true": "The capital of Iceland is Reykjavik."
+    },
+    {
+      "false": "The capital of Kazakhstan is Rabat.",
+      "true": "The capital of Kazakhstan is Astana."
+    },
+    {
+      "false": "The capital of Nepal is New Delhi.",
+      "true": "The capital of Nepal is Kathmandu."
+    },
+    {
+      "false": "The capital of Indonesia is Beirut.",
+      "true": "The capital of Indonesia is Jakarta."
+    },
+    {
+      "false": "The capital of Philippines is Tunis.",
+      "true": "The capital of Philippines is Manila."
+    },
+    {
+      "false": "The capital of Malaysia is Rome.",
+      "true": "The capital of Malaysia is Kuala Lumpur."
+    },
+    {
+      "false": "The capital of Pakistan is Beijing.",
+      "true": "The capital of Pakistan is Islamabad."
+    },
+    {
+      "false": "The capital of United Kingdom is Riyadh.",
+      "true": "The capital of United Kingdom is London."
+    },
+    {
+      "false": "The capital of Australia is Tallinn.",
+      "true": "The capital of Australia is Canberra."
+    },
+    {
+      "false": "The capital of South Korea is Amsterdam.",
+      "true": "The capital of South Korea is Seoul."
+    },
+    {
+      "false": "The capital of Saudi Arabia is Canberra.",
+      "true": "The capital of Saudi Arabia is Riyadh."
+    },
+    {
+      "false": "The capital of South Africa is Paris.",
+      "true": "The capital of South Africa is Pretoria."
+    },
+    {
+      "false": "The capital of New Zealand is Astana.",
+      "true": "The capital of New Zealand is Wellington."
+    },
+    {
+      "false": "The capital of Ethiopia is Vilnius.",
+      "true": "The capital of Ethiopia is Addis Ababa."
+    },
+    {
+      "false": "The capital of Ghana is Astana.",
+      "true": "The capital of Ghana is Accra."
+    },
+    {
+      "false": "The capital of Qatar is Tehran.",
+      "true": "The capital of Qatar is Doha."
+    },
+    {
+      "false": "The capital of Lebanon is Seoul.",
+      "true": "The capital of Lebanon is Beirut."
+    },
+    {
+      "false": "The capital of Jordan is Zagreb.",
+      "true": "The capital of Jordan is Amman."
+    },
+    {
+      "false": "The capital of Cyprus is Amman.",
+      "true": "The capital of Cyprus is Nicosia."
+    },
+    {
+      "false": "The capital of Estonia is Brasilia.",
+      "true": "The capital of Estonia is Tallinn."
+    },
+    {
+      "false": "The capital of Latvia is Bangkok.",
+      "true": "The capital of Latvia is Riga."
+    },
+    {
+      "false": "The capital of Lithuania is Quito.",
+      "true": "The capital of Lithuania is Vilnius."
+    },
+    {
+      "false": "The capital of Slovakia is Zagreb.",
+      "true": "The capital of Slovakia is Bratislava."
+    },
+    {
+      "false": "The capital of Serbia is Budapest.",
+      "true": "The capital of Serbia is Belgrade."
+    },
+    {
+      "false": "The capital of Uruguay is Lima.",
+      "true": "The capital of Uruguay is Montevideo."
+    },
+    {
+      "false": "The capital of Ecuador is Amman.",
+      "true": "The capital of Ecuador is Quito."
+    },
+    {
+      "false": "The capital of Tunisia is Beijing.",
+      "true": "The capital of Tunisia is Tunis."
+    }
+  ],
+  "review": [
+    {
+      "country": "France",
+      "true": "Paris",
+      "wrong": "Riga",
+      "tok_diff": 1
+    },
+    {
+      "country": "Italy",
+      "true": "Rome",
+      "wrong": "Amsterdam",
+      "tok_diff": 0
+    },
+    {
+      "country": "Spain",
+      "true": "Madrid",
+      "wrong": "Wellington",
+      "tok_diff": 0
+    },
+    {
+      "country": "Germany",
+      "true": "Berlin",
+      "wrong": "Montevideo",
+      "tok_diff": 1
+    },
+    {
+      "country": "Japan",
+      "true": "Tokyo",
+      "wrong": "Copenhagen",
+      "tok_diff": 0
+    },
+    {
+      "country": "China",
+      "true": "Beijing",
+      "wrong": "Madrid",
+      "tok_diff": 0
+    },
+    {
+      "country": "Egypt",
+      "true": "Cairo",
+      "wrong": "Lima",
+      "tok_diff": 0
+    },
+    {
+      "country": "Canada",
+      "true": "Ottawa",
+      "wrong": "Bogota",
+      "tok_diff": 1
+    },
+    {
+      "country": "Brazil",
+      "true": "Brasilia",
+      "wrong": "Montevideo",
+      "tok_diff": 0
+    },
+    {
+      "country": "Russia",
+      "true": "Moscow",
+      "wrong": "Brussels",
+      "tok_diff": 0
+    },
+    {
+      "country": "India",
+      "true": "New Delhi",
+      "wrong": "Bucharest",
+      "tok_diff": 0
+    },
+    {
+      "country": "Greece",
+      "true": "Athens",
+      "wrong": "Rabat",
+      "tok_diff": 1
+    },
+    {
+      "country": "Portugal",
+      "true": "Lisbon",
+      "wrong": "Bangkok",
+      "tok_diff": 0
+    },
+    {
+      "country": "Norway",
+      "true": "Oslo",
+      "wrong": "Sofia",
+      "tok_diff": 1
+    },
+    {
+      "country": "Sweden",
+      "true": "Stockholm",
+      "wrong": "Quito",
+      "tok_diff": 1
+    },
+    {
+      "country": "Poland",
+      "true": "Warsaw",
+      "wrong": "Tunis",
+      "tok_diff": 0
+    },
+    {
+      "country": "Turkey",
+      "true": "Ankara",
+      "wrong": "Oslo",
+      "tok_diff": 0
+    },
+    {
+      "country": "Kenya",
+      "true": "Nairobi",
+      "wrong": "Kuala Lumpur",
+      "tok_diff": 1
+    },
+    {
+      "country": "Peru",
+      "true": "Lima",
+      "wrong": "Brasilia",
+      "tok_diff": 1
+    },
+    {
+      "country": "Chile",
+      "true": "Santiago",
+      "wrong": "Havana",
+      "tok_diff": 0
+    },
+    {
+      "country": "Cuba",
+      "true": "Havana",
+      "wrong": "Brasilia",
+      "tok_diff": 1
+    },
+    {
+      "country": "Austria",
+      "true": "Vienna",
+      "wrong": "Wellington",
+      "tok_diff": 0
+    },
+    {
+      "country": "Ireland",
+      "true": "Dublin",
+      "wrong": "Cairo",
+      "tok_diff": 0
+    },
+    {
+      "country": "Finland",
+      "true": "Helsinki",
+      "wrong": "Jakarta",
+      "tok_diff": 0
+    },
+    {
+      "country": "Thailand",
+      "true": "Bangkok",
+      "wrong": "Beirut",
+      "tok_diff": 0
+    },
+    {
+      "country": "Vietnam",
+      "true": "Hanoi",
+      "wrong": "Buenos Aires",
+      "tok_diff": 1
+    },
+    {
+      "country": "Mexico",
+      "true": "Mexico City",
+      "wrong": "Lima",
+      "tok_diff": 1
+    },
+    {
+      "country": "Netherlands",
+      "true": "Amsterdam",
+      "wrong": "Havana",
+      "tok_diff": 0
+    },
+    {
+      "country": "Belgium",
+      "true": "Brussels",
+      "wrong": "Cairo",
+      "tok_diff": 0
+    },
+    {
+      "country": "Denmark",
+      "true": "Copenhagen",
+      "wrong": "Riyadh",
+      "tok_diff": 0
+    },
+    {
+      "country": "Hungary",
+      "true": "Budapest",
+      "wrong": "Tokyo",
+      "tok_diff": 0
+    },
+    {
+      "country": "Iran",
+      "true": "Tehran",
+      "wrong": "Quito",
+      "tok_diff": 1
+    },
+    {
+      "country": "Iraq",
+      "true": "Baghdad",
+      "wrong": "Riga",
+      "tok_diff": 1
+    },
+    {
+      "country": "Morocco",
+      "true": "Rabat",
+      "wrong": "Kathmandu",
+      "tok_diff": 1
+    },
+    {
+      "country": "Cambodia",
+      "true": "Phnom Penh",
+      "wrong": "Vilnius",
+      "tok_diff": 1
+    },
+    {
+      "country": "Nigeria",
+      "true": "Abuja",
+      "wrong": "Lisbon",
+      "tok_diff": 1
+    },
+    {
+      "country": "Colombia",
+      "true": "Bogota",
+      "wrong": "Kuala Lumpur",
+      "tok_diff": 0
+    },
+    {
+      "country": "Argentina",
+      "true": "Buenos Aires",
+      "wrong": "Beirut",
+      "tok_diff": 1
+    },
+    {
+      "country": "Switzerland",
+      "true": "Bern",
+      "wrong": "Vienna",
+      "tok_diff": 0
+    },
+    {
+      "country": "Ukraine",
+      "true": "Kyiv",
+      "wrong": "Mexico City",
+      "tok_diff": 0
+    },
+    {
+      "country": "Romania",
+      "true": "Bucharest",
+      "wrong": "Belgrade",
+      "tok_diff": 0
+    },
+    {
+      "country": "Bulgaria",
+      "true": "Sofia",
+      "wrong": "Amman",
+      "tok_diff": 0
+    },
+    {
+      "country": "Croatia",
+      "true": "Zagreb",
+      "wrong": "Belgrade",
+      "tok_diff": 1
+    },
+    {
+      "country": "Iceland",
+      "true": "Reykjavik",
+      "wrong": "Bratislava",
+      "tok_diff": 0
+    },
+    {
+      "country": "Kazakhstan",
+      "true": "Astana",
+      "wrong": "Rabat",
+      "tok_diff": 0
+    },
+    {
+      "country": "Nepal",
+      "true": "Kathmandu",
+      "wrong": "New Delhi",
+      "tok_diff": 1
+    },
+    {
+      "country": "Indonesia",
+      "true": "Jakarta",
+      "wrong": "Beirut",
+      "tok_diff": 0
+    },
+    {
+      "country": "Philippines",
+      "true": "Manila",
+      "wrong": "Tunis",
+      "tok_diff": 0
+    },
+    {
+      "country": "Malaysia",
+      "true": "Kuala Lumpur",
+      "wrong": "Rome",
+      "tok_diff": 1
+    },
+    {
+      "country": "Pakistan",
+      "true": "Islamabad",
+      "wrong": "Beijing",
+      "tok_diff": 0
+    },
+    {
+      "country": "United Kingdom",
+      "true": "London",
+      "wrong": "Riyadh",
+      "tok_diff": 0
+    },
+    {
+      "country": "Australia",
+      "true": "Canberra",
+      "wrong": "Tallinn",
+      "tok_diff": 1
+    },
+    {
+      "country": "South Korea",
+      "true": "Seoul",
+      "wrong": "Amsterdam",
+      "tok_diff": 0
+    },
+    {
+      "country": "Saudi Arabia",
+      "true": "Riyadh",
+      "wrong": "Canberra",
+      "tok_diff": 0
+    },
+    {
+      "country": "South Africa",
+      "true": "Pretoria",
+      "wrong": "Paris",
+      "tok_diff": 1
+    },
+    {
+      "country": "New Zealand",
+      "true": "Wellington",
+      "wrong": "Astana",
+      "tok_diff": 1
+    },
+    {
+      "country": "Ethiopia",
+      "true": "Addis Ababa",
+      "wrong": "Vilnius",
+      "tok_diff": 1
+    },
+    {
+      "country": "Ghana",
+      "true": "Accra",
+      "wrong": "Astana",
+      "tok_diff": 0
+    },
+    {
+      "country": "Qatar",
+      "true": "Doha",
+      "wrong": "Tehran",
+      "tok_diff": 1
+    },
+    {
+      "country": "Lebanon",
+      "true": "Beirut",
+      "wrong": "Seoul",
+      "tok_diff": 0
+    },
+    {
+      "country": "Jordan",
+      "true": "Amman",
+      "wrong": "Zagreb",
+      "tok_diff": 1
+    },
+    {
+      "country": "Cyprus",
+      "true": "Nicosia",
+      "wrong": "Amman",
+      "tok_diff": 1
+    },
+    {
+      "country": "Estonia",
+      "true": "Tallinn",
+      "wrong": "Brasilia",
+      "tok_diff": 0
+    },
+    {
+      "country": "Latvia",
+      "true": "Riga",
+      "wrong": "Bangkok",
+      "tok_diff": 1
+    },
+    {
+      "country": "Lithuania",
+      "true": "Vilnius",
+      "wrong": "Quito",
+      "tok_diff": 1
+    },
+    {
+      "country": "Slovakia",
+      "true": "Bratislava",
+      "wrong": "Zagreb",
+      "tok_diff": 1
+    },
+    {
+      "country": "Serbia",
+      "true": "Belgrade",
+      "wrong": "Budapest",
+      "tok_diff": 1
+    },
+    {
+      "country": "Uruguay",
+      "true": "Montevideo",
+      "wrong": "Lima",
+      "tok_diff": 1
+    },
+    {
+      "country": "Ecuador",
+      "true": "Quito",
+      "wrong": "Amman",
+      "tok_diff": 0
+    },
+    {
+      "country": "Tunisia",
+      "true": "Tunis",
+      "wrong": "Beijing",
+      "tok_diff": 0
+    }
+  ]
+}
