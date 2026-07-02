@@ -1,0 +1,5 @@
+# Backend-only deps (in addition to the root requirements.txt: torch,
+# transformer_lens, scikit-learn, numpy). Install into the same venv.
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.0
